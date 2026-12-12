@@ -177,3 +177,20 @@ textarea { min-height: 70px; resize: vertical; }
 @media (prefers-color-scheme: dark) { .mini td.on, .board .bn.on { color: #1f1503; } }
 .fb-note { color: var(--muted); font-size: 13px; line-height: 1.45; margin: 8px 0 0; overflow-wrap: anywhere; }
 .fb-note a { color: var(--accent); }
+
+.fs-btn { display: none; }
+html.screen-mode .topbar, html.screen-mode aside, html.screen-mode .left, html.screen-mode #cardsView, html.screen-mode .call-btns, html.screen-mode .check-card, html.screen-mode .call-side .check, html.screen-mode .call-side .hint, html.screen-mode .fb-note, html.screen-mode #toast { display: none !important; }
+html.screen-mode body { margin: 0; overflow: hidden; }
+html.screen-mode main, html.screen-mode .layout, html.screen-mode section { display: block !important; max-width: none !important; width: 100% !important; margin: 0 !important; padding: 0 !important; grid-template-columns: 1fr !important; }
+html.screen-mode .caller { height: 100vh; box-sizing: border-box; padding: 2vh 2vw !important; display: flex !important; flex-direction: column; gap: 2vh; }
+html.screen-mode .call-top { display: flex; align-items: center; justify-content: center; gap: 4vw; }
+html.screen-mode .ball { width: 34vh; height: 34vh; font-size: 13vh; }
+html.screen-mode .ball.small-text { font-size: 5vh; }
+html.screen-mode .call-count { font-size: 4vh; font-weight: 700; }
+html.screen-mode .fs-btn { display: inline-block; position: fixed; top: 10px; right: 10px; opacity: .6; }
+html.screen-mode:fullscreen .fs-btn, html.screen-mode .fs-btn:hover { opacity: 1; }
+html:fullscreen .fs-btn { display: none !important; }
+html.screen-mode .board { flex: 1; gap: .6vh; padding: 1vh; align-content: stretch; }
+html.screen-mode .board .bn { font-size: 4.2vh; padding: 0; display: flex; align-items: center; justify-content: center; }
+html.screen-mode .board .bl { font-size: 5vh; }
+html.screen-mode .board.words .bn { font-size: 3.2vh; padding: .6vh 1.2vw; }

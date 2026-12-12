@@ -1,4 +1,4 @@
-const CACHE = 'bingopress-v9';
+const CACHE = 'bingopress-v10';
 const ASSETS = ['./', 'index.html', 'help.html', 'style.css', 'app.js', 'rate.js', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-512-maskable.png', 'privacy.html'];
 
 self.addEventListener('install', (e) => {
